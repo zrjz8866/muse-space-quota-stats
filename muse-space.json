@@ -1,0 +1,20 @@
+{
+  "category": "办公",
+  "cover": "screenshots/01.png",
+  "name": "额度算力统计表",
+  "requiredApps": [],
+  "sources": [
+    "https://x.com/linbai489068/status/2135435613386199414"
+  ],
+  "spec": "1",
+  "summary": "看清额度花在哪：分类占比、真实余量与任务消耗日志",
+  "tags": [
+    "额度统计",
+    "Token",
+    "算力",
+    "消耗日志",
+    "办公效率"
+  ],
+  "version": "1.0.0",
+  "shareUrl": "https://muse.ai/s/e-du-suan-li-tong-ji-biao-xzj74wyxd9sxcxp/4WQj585rzXRtu2rVH0sac3-JHC4JgA6RlzPI6O9uwpY"
+}

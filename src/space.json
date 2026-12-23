@@ -1,0 +1,8 @@
+{
+  "description": "一个统计 Muse 额度消耗的看板空间，展示各类任务的消耗占比、真实额度余量和手动记录的任务消耗日志。",
+  "entry": "client/dist/index.html",
+  "name": "额度算力统计表",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "e-du-suan-li-tong-ji-biao"
+}
